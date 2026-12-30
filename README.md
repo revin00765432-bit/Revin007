@@ -8,7 +8,7 @@
   <tr>
     <td width="72%" valign="top">
       <strong>Revin Samuel</strong><br/>
-      <sub>Business Intelligence &amp; Data Analyst · MSc in Mathematics (USM)</sub><br/><br/>
+      <sub>Business Intelligence &amp; Researcher · MSc in Mathematics (USM)</sub><br/><br/>
       Turning messy operational sheets into SQL models, Power BI &amp; Looker Studio dashboards, and zero-overhead automation workflows.<br/><br/>
       <a href="https://www.linkedin.com"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
       <a href="mailto:revin00765432@gmail.com"><img src="https://img.shields.io/badge/Email-revin00765432%40gmail.com-1e293b?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
