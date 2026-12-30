@@ -6,7 +6,7 @@ import urllib.request
 from datetime import datetime, timedelta, timezone
 
 # ---------------- CONFIGURATION ----------------
-USERNAME = os.getenv("revin00765432-bit", "Revin007")
+USERNAME = os.getenv("GITHUB_USERNAME", "revin00765432-bit")
 DISPLAY_NAME = "REVIN SAMUEL"
 CITY_NAME = "Penang"
 LATITUDE = 5.4141
