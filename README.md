@@ -25,14 +25,6 @@
   </tr>
 </table>
 
-<table width="100%">
-  <tr>
-    <td align="center" width="25%"><strong>3,300+</strong><br/><sub>RECORDS SCALED</sub></td>
-    <td align="center" width="25%"><strong>10 → 22</strong><br/><sub>VENUE SUBMISSIONS</sub></td>
-    <td align="center" width="25%"><strong>91%</strong><br/><sub>REVIEW TIME CUT</sub></td>
-    <td align="center" width="25%"><strong>$0 / mo</strong><br/><sub>STOREFRONT STACK</sub></td>
-  </tr>
-</table>
 
 ## `> FEATURED PROJECTS`
 
