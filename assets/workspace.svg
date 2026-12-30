@@ -38,8 +38,8 @@
   
   <circle cx="656" cy="62" r="24" fill="#cbd5e1" stroke="#334155" stroke-width="4"/>
   <circle cx="656" cy="62" r="20" fill="#f8fafc"/>
-  <line x1="656" y1="62" x2="665" y2="69" stroke="#0f172a" stroke-width="3" stroke-linecap="square"/>
-  <line x1="656" y1="62" x2="672" y2="62" stroke="#334155" stroke-width="2" stroke-linecap="square"/>
+  <line x1="656" y1="62" x2="651" y2="52" stroke="#0f172a" stroke-width="3" stroke-linecap="square"/>
+  <line x1="656" y1="62" x2="664" y2="48" stroke="#334155" stroke-width="2" stroke-linecap="square"/>
   <rect x="654" y="60" width="4" height="4" fill="#0f172a"/>
 
 
@@ -103,6 +103,6 @@
   </text>
 
   <!-- Status Footer -->
-  <text x="24" y="294" fill="#64748b" font-family="monospace" font-size="11">Penang · 30°C · 16:15 MYT</text>
+  <text x="24" y="294" fill="#64748b" font-family="monospace" font-size="11">Penang · 26°C · 23:05 MYT</text>
   <text x="816" y="294" text-anchor="end" fill="#64748b" font-family="monospace" font-size="11">books: Python, SQL, Power BI, Apps Script, C++</text>
 </svg>
